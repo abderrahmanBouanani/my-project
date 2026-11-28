@@ -28,6 +28,18 @@
       "created_at": "2026-11-28T13:47:49.873Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "0f4912c0-20c3-4816-a779-e20b81a5b417",
+      "role": "user",
+      "content": "fork it and make one version of mine in my github",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-11-28T13:49:02.000Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
