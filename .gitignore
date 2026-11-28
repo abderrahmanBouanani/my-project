@@ -6,9 +6,24 @@ __pycache__/
 target/
 vendor/
 .gradle/
+.gradle
 DerivedData/
 .next/cache/
 .turbo/
 .cache/
 .DS_Store
 *.log
+
+# Android / Gradle / Tachiyomi Extensions
+/local.properties
+/.idea/workspace.xml
+build/
+/captures
+.idea/
+*.iml
+repo/
+apk/
+gen
+generated-src/
+*.jks
+*.keystore
